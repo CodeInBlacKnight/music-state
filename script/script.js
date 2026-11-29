@@ -95,3 +95,33 @@ document.querySelectorAll('.whatsapp-link').forEach(link => {
         link.href = `https://wa.me/261346925735?text=${encodeURIComponent(message)}`;
     }
 });
+
+
+// Menu mobile : ouverture/fermeture du panneau de navigation.
+const navToggle = document.querySelector('.nav-toggle');
+const mainNavigation = document.querySelector('#main-navigation');
+
+if (navToggle && mainNavigation) {
+    navToggle.addEventListener('click', () => {
+        const isOpen = navToggle.getAttribute('aria-expanded') === 'true';
+        navToggle.setAttribute('aria-expanded', String(!isOpen));
+        navToggle.setAttribute('aria-label', isOpen ? 'Ouvrir le menu' : 'Fermer le menu');
+        mainNavigation.classList.toggle('is-open', !isOpen);
+    });
+
+    mainNavigation.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', () => {
+            navToggle.setAttribute('aria-expanded', 'false');
+            navToggle.setAttribute('aria-label', 'Ouvrir le menu');
+            mainNavigation.classList.remove('is-open');
+        });
+    });
+
+    document.addEventListener('keydown', event => {
+        if (event.key === 'Escape') {
+            navToggle.setAttribute('aria-expanded', 'false');
+            navToggle.setAttribute('aria-label', 'Ouvrir le menu');
+            mainNavigation.classList.remove('is-open');
+        }
+    });
+}

@@ -14,10 +14,13 @@
     <!-- HEADER -->
     <header>
         <div class="container header-inner">
-            <a href="#" class="logo">
+            <a href="#home" class="logo" aria-label="Music State - Accueil">
                 <img src="images/logo.png" alt="logo music state" class="logo-img">
             </a>
-            <nav class="nav-links">
+            <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-navigation" aria-label="Ouvrir le menu">
+                <span></span><span></span><span></span>
+            </button>
+            <nav class="nav-links" id="main-navigation">
                 <a href="#home">Accueil</a>
                 <a href="#artists">Nos artistes</a>
                 <a href="#releases">Musique</a>
