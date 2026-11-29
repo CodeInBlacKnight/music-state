@@ -812,3 +812,33 @@ footer {
     .header-actions a svg { width: 17px; height: 17px; }
     .social-links { gap: 20px; }
 }
+
+
+/* Clear play affordance on clickable release cards */
+.release-play-button {
+    position: absolute;
+    z-index: 2;
+    top: 50%;
+    left: 50%;
+    width: 64px;
+    height: 64px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transform: translate(-50%, -50%);
+    border: 2px solid rgba(255,255,255,.9);
+    border-radius: 50%;
+    color: #fff;
+    background: rgba(0,0,0,.48);
+    box-shadow: 0 4px 18px rgba(0,0,0,.35);
+    transition: transform .2s ease, background .2s ease;
+    pointer-events: none;
+}
+.release-play-button svg { width: 27px; height: 27px; margin-left: 4px; }
+.release-card:hover .release-play-button {
+    transform: translate(-50%, -50%) scale(1.1);
+    background: rgba(0,0,0,.72);
+}
+@media (max-width: 768px) {
+    .release-play-button { width: 58px; height: 58px; }
+}
