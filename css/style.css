@@ -696,3 +696,36 @@ footer {
     .social-links { flex-wrap: wrap; gap: 20px; }
     .footer-cta h2 { font-size: 1.8rem; }
 }
+
+/* --- MUSIC STATE UPDATES --- */
+.header-actions a { display: inline-flex; align-items: center; }
+.header-actions a svg { width: 20px; height: 20px; fill: white; }
+.artist-card { cursor: default; }
+.artist-arrow { cursor: pointer; flex: 0 0 auto; }
+.artist-arrow:focus-visible, .artist-modal-close:focus-visible, a:focus-visible { outline: 2px solid var(--accent-green); outline-offset: 4px; }
+.release-info { min-height: 76px; }
+.release-info h4 { margin-bottom: 0; }
+.social-item { text-align: center; }
+.footer-social a { display: inline-flex; }
+.footer-social svg { fill: var(--text-gray); }
+.professional-copy { margin: 0 auto 24px; max-width: 560px; color: var(--text-gray); }
+.contact-section { background: var(--bg-dark); padding: 80px 0; }
+.contact-inner { display: flex; align-items: center; justify-content: space-between; gap: 40px; }
+.contact-inner h2 { font-size: 2.5rem; line-height: 1.15; margin-bottom: 12px; }
+.contact-inner p { color: var(--text-gray); max-width: 480px; }
+.contact-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+.artist-modal { position: fixed; inset: 0; z-index: 1000; display: none; align-items: center; justify-content: center; padding: 24px; }
+.artist-modal.is-open { display: flex; }
+.artist-modal-backdrop { position: absolute; inset: 0; background: rgba(0,0,0,.78); backdrop-filter: blur(5px); }
+.artist-modal-panel { position: relative; z-index: 1; width: min(100%, 480px); padding: 36px; border-radius: 16px; background: #171717; border: 1px solid rgba(255,255,255,.12); box-shadow: 0 24px 80px rgba(0,0,0,.45); }
+.artist-modal-panel h2 { font-size: 2rem; margin: 8px 0 4px; }
+.artist-modal-panel p { color: var(--text-gray); margin: 12px 0 22px; }
+.artist-modal-panel .artist-modal-genre { color: var(--accent-green); margin: 0; }
+.artist-modal-close { position: absolute; top: 12px; right: 16px; border: 0; background: transparent; color: white; font-size: 2rem; cursor: pointer; }
+@media (max-width: 768px) {
+    .contact-inner { flex-direction: column; align-items: flex-start; }
+    .contact-inner h2 { font-size: 2rem; }
+    .contact-actions { width: 100%; }
+    .contact-actions .btn { flex: 1 1 100%; justify-content: center; }
+    .artist-modal-panel { padding: 28px 22px; }
+}
