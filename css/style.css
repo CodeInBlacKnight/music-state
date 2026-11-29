@@ -797,3 +797,18 @@ footer {
 }
 .artist-arrow:hover { background: var(--accent-green); border-color: var(--accent-green); color: black; }
 .release-card:focus-visible { outline: 2px solid var(--accent-green); outline-offset: 4px; }
+
+
+/* Social platforms: Facebook, YouTube, Instagram and TikTok */
+.header-actions { gap: 13px; }
+.header-actions a { opacity: .82; transition: var(--transition); }
+.header-actions a:hover { opacity: 1; transform: translateY(-2px); }
+.social-links { flex-wrap: wrap; }
+.social-item { min-width: 62px; }
+.footer-social a { align-items: center; justify-content: center; }
+.footer-social a:hover svg { fill: white; }
+@media (max-width: 768px) {
+    .header-actions { gap: 10px; margin-left: 8px; }
+    .header-actions a svg { width: 17px; height: 17px; }
+    .social-links { gap: 20px; }
+}
