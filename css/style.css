@@ -842,3 +842,22 @@ footer {
 @media (max-width: 768px) {
     .release-play-button { width: 58px; height: 58px; }
 }
+
+
+/* Featured release: use Music State's existing green accent */
+.release-card.featured-release {
+    border: 2px solid var(--accent-green);
+    background: rgba(0, 230, 118, 0.09);
+    box-shadow: 0 0 22px rgba(0, 230, 118, 0.12);
+}
+.release-card.featured-release .release-info h4 {
+    color: var(--accent-green);
+}
+.release-card.featured-release .release-play-button {
+    border-color: var(--accent-green);
+    color: var(--accent-green);
+    background: rgba(0, 0, 0, 0.72);
+}
+.release-card.featured-release:hover {
+    box-shadow: 0 8px 28px rgba(0, 230, 118, 0.2);
+}
